@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div{
+     width: 12rem;
+    height: 15rem;
+    background-color: dodgerblue;
+}
+
+
+/* .card{
+    width: 12rem;
+    height: 15rem;
+    background-color: dodgerblue;
+} */
+ #card2{
+    background-color: red;
+    position: absolute;
+    top: 5rem;
+    bottom: ;
+    left: 4rem;
+    right: ;
+    
+}  
+
+#card3{
+    background-color:blue;
+    position: relative;
+    top: -3rem;
+    bottom: ;
+    left: 7rem;
+    right: ;
+}  
+
+
+#card4{
+    background-color:blueviolet;
+    position: absolute;
+    top: 16rem;
+    bottom: ;
+    left: 10rem;
+    right: ;
+}
+
+#card5{
+    background-color:yellow;
+    position: relative;
+    width: 12rem;
+    height: 12rem;
+    top: -9rem;
+    bottom: ;
+    left: 16rem;
+    right: ;
+    
+} 
+/* #card2{
+    background-color: red;
+    position: relative;
+    top: 0;
+    bottom: ;
+    left: 12rem;
+    right: ;
+} */
+
+/* #card2{
+    background-color: red;
+    position: fixed;
+    top: 0;
+    bottom: ;
+    left: 12rem;
+    right: ;
+} */
+
+/* #card2{
+    background-color: red;
+    position:absolute ;
+    top: 0;
+    bottom: ;
+    left: 12rem;
+    right: ;
+} */
